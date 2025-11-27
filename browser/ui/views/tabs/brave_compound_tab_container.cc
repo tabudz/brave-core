@@ -45,7 +45,7 @@ class ContentsView : public views::View {
     container_->ChildPreferredSizeChanged(child);
   }
 
-  base::raw_ptr<BraveCompoundTabContainer> container_;
+  raw_ptr<BraveCompoundTabContainer> container_;
 };
 
 // A custom scroll view to avoid bugs from upstream
@@ -54,9 +54,8 @@ class ContentsView : public views::View {
 //    easier to manipulate offset.
 //  * When disabling ScrollWithLayers, OnScrollEvent cause DCHECK failure.
 //  * Even when scrollbar is kHiddenButEnabled, the width for contents view is
-//  cut off.
-//    In order to avoid that, attach overlay scroll bar which doesn't take
-//    space.
+//    cut off. In order to avoid that, attach overlay scroll bar which doesn't
+//    take space.
 class CustomScrollView : public views::ScrollView {
   METADATA_HEADER(CustomScrollView, views::ScrollView)
  public:
@@ -143,8 +142,8 @@ void BraveCompoundTabContainer::SetAvailableWidthCallback(
 BraveCompoundTabContainer::~BraveCompoundTabContainer() {
   if (scroll_view_) {
     // Remove scroll view and set this as the parent of
-    // |unpinned_tab_container_| so that clean up can be done by upstream code.
-    SetScrollEnabled(false);
+    // |unpinned_tab_container_| so that clean up can be done by upstream
+    code.SetScrollEnabled(false);
   }
 }
 
@@ -206,8 +205,8 @@ void BraveCompoundTabContainer::TransferTabBetweenContainers(
     return;
   }
 
-  // Override transfer animation so that it goes well with vertical tab strip.
-  CompleteAnimationAndLayout();
+  // Override transfer animation so that it goes well with vertical tab
+  strip.CompleteAnimationAndLayout();
 
   const bool is_pinned = to_model_index < NumPinnedTabs();
   bool layout_dirty = false;
@@ -333,9 +332,9 @@ std::vector<Tab*> BraveCompoundTabContainer::AddTabs(
   // Upstream implementation expects all tabs to be either pinned or unpinned.
   // It also checks that the index of pinned tabs is <= than NumPinnedTabs(),
   // which returns 0 and triggers a check. That check doesn't make sense since
-  // if I am adding 2 pinned tabs with model_indexes 0 and 1, when checking
-  // for model_index 1 NumPinnedTabs() would still return 0 as we have not added
-  // the tab with the index 0 yet. So, add tabs ourselves.
+  // if I am adding 2 pinned tabs with model_indexes 0 and 1, when checking for
+  // model_index 1 NumPinnedTabs() would still return 0 as we have not added the
+  // tab with the index 0 yet. So, add tabs ourselves.
   std::vector<TabInsertionParams> pinned_tabs_params;
   std::vector<TabInsertionParams> unpinned_tabs_params;
   for (auto& params : tabs_params) {
@@ -465,8 +464,8 @@ BrowserRootView::DropTarget* BraveCompoundTabContainer::GetDropTarget(
 void BraveCompoundTabContainer::PaintChildren(const views::PaintInfo& info) {
   if (ShouldShowVerticalTabs()) {
     // Bypass CompoundTabContainer::PaintChildren() implementation.
-    // CompoundTabContainer calls children's View::Paint() even when they have
-    // their own layer, which shouldn't happen.
+    // CompoundTabContainer calls children's View::Paint() even when they
+    // have their own layer, which shouldn't happen.
     views::View::PaintChildren(info);
   } else {
     CompoundTabContainer::PaintChildren(info);
@@ -535,8 +534,8 @@ gfx::Rect BraveCompoundTabContainer::ConvertUnpinnedContainerIdealBoundsToLocal(
 
   if (scroll_view_) {
     return views::View::ConvertRectToTarget(
-        /*source=*/base::to_address(unpinned_tab_container_), /*target=*/this,
-        ideal_bounds);
+        /*source=*/base::to_address(unpinned_tab_container_),
+        /*target=*/this, ideal_bounds);
   }
 
   ideal_bounds.Offset(0, unpinned_tab_container_->y());
