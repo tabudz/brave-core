@@ -16,9 +16,9 @@ import argparse
 import os.path
 import sys
 import glob
-from lib.l10n.grd_utils import (BRANDS, add_installer_strings,
-                                braveify_grd_in_place, braveify_grd_tree,
-                                get_brand_from_grd_name, INSTALLER_STRINGS,
+from lib.l10n.grd_utils import (BRANDS, braveify_grd_in_place,
+                                braveify_grd_tree, get_brand_from_grd_name,
+                                INSTALLER_STRINGS,
                                 GOOGLE_CHROME_STRINGS_MIGRATION_MAP,
                                 get_override_file_path, textify,
                                 write_xml_file_from_tree)
