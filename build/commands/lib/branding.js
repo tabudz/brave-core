@@ -225,6 +225,10 @@ exports.update = () => {
     path.join(braveAppVectorIconsDir, 'vector_icons', 'brave'),
     path.join(chromeComponentsDir, 'vector_icons', 'brave'),
   ])
+  fileMap.add([
+    path.join(braveAppVectorIconsDir, 'vector_icons', 'brave_origin'),
+    path.join(chromeComponentsDir, 'vector_icons', 'brave_origin'),
+  ])
   // Copy chrome-logo-faded.png for replacing chrome logo of welcome page with brave's on Win8.
   fileMap.add([
     path.join(braveBrowserResourcesDir, 'chrome-logo-faded.png'),
