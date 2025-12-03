@@ -257,7 +257,10 @@ def CheckNewThemeFilesForUpstreamOverride(input_api, output_api):
     for f in new_sources:
         if is_channelized_path(f, input_api):
             continue  # Skip checking upstream for channelized files
-        upstream_file = f.replace('/brave/', '/chromium/')
+        # app/theme/brave/ and app/theme/brave_origin/ both override
+        # chrome/app/theme/chromium/.
+        upstream_file = f.replace('app/theme/brave_origin/', 'app/theme/chromium/')
+        upstream_file = upstream_file.replace('app/theme/brave/', 'app/theme/chromium/')
         path = brave_chromium_utils.wspath(f'//chrome/{upstream_file}')
         if not os.path.exists(path):
             problems.append(upstream_file)

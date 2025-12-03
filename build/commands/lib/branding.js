@@ -123,12 +123,54 @@ exports.update = () => {
     path.join(chromeAppDir, 'theme', 'brave'),
   ])
   fileMap.add([
+    path.join(braveAppDir, 'theme', 'brave_origin'),
+    path.join(chromeAppDir, 'theme', 'brave_origin'),
+  ])
+  fileMap.add([
     path.join(braveAppDir, 'theme', 'default_100_percent', 'brave'),
     path.join(chromeAppDir, 'theme', 'default_100_percent', 'brave'),
   ])
   fileMap.add([
+    path.join(
+      braveComponentsDir,
+      'resources',
+      'default_100_percent',
+      'brave_origin',
+    ),
+    path.join(chromeAppDir, 'theme', 'default_100_percent', 'brave_origin'),
+  ])
+  // Also copy to brave/app/theme for GRD file resolution
+  fileMap.add([
+    path.join(
+      braveComponentsDir,
+      'resources',
+      'default_100_percent',
+      'brave_origin',
+    ),
+    path.join(braveAppDir, 'theme', 'default_100_percent', 'brave_origin'),
+  ])
+  fileMap.add([
     path.join(braveAppDir, 'theme', 'default_200_percent', 'brave'),
     path.join(chromeAppDir, 'theme', 'default_200_percent', 'brave'),
+  ])
+  fileMap.add([
+    path.join(
+      braveComponentsDir,
+      'resources',
+      'default_200_percent',
+      'brave_origin',
+    ),
+    path.join(chromeAppDir, 'theme', 'default_200_percent', 'brave_origin'),
+  ])
+  // Also copy to brave/app/theme for GRD file resolution
+  fileMap.add([
+    path.join(
+      braveComponentsDir,
+      'resources',
+      'default_200_percent',
+      'brave_origin',
+    ),
+    path.join(braveAppDir, 'theme', 'default_200_percent', 'brave_origin'),
   ])
   fileMap.add([
     path.join(braveAppDir, 'theme', 'default_100_percent', 'common'),
@@ -142,8 +184,18 @@ exports.update = () => {
     path.join(braveComponentsDir, 'resources', 'default_100_percent'),
     path.join(chromeComponentsDir, 'resources', 'default_100_percent'),
   ])
+  // Copy product logos for brave://version page. Use brave_origin logos when
+  // is_brave_origin_branded is true.
+  const componentResourcesSourceDir = config.isBraveOriginBranded
+    ? 'brave_origin'
+    : 'brave'
   fileMap.add([
-    path.join(braveComponentsDir, 'resources', 'default_100_percent', 'brave'),
+    path.join(
+      braveComponentsDir,
+      'resources',
+      'default_100_percent',
+      componentResourcesSourceDir,
+    ),
     path.join(
       chromeComponentsDir,
       'resources',
@@ -156,7 +208,12 @@ exports.update = () => {
     path.join(chromeComponentsDir, 'resources', 'default_200_percent'),
   ])
   fileMap.add([
-    path.join(braveComponentsDir, 'resources', 'default_200_percent', 'brave'),
+    path.join(
+      braveComponentsDir,
+      'resources',
+      'default_200_percent',
+      componentResourcesSourceDir,
+    ),
     path.join(
       chromeComponentsDir,
       'resources',
@@ -224,6 +281,9 @@ exports.update = () => {
   ])
 
   // Copy to make our ${branding_path_product}_behaviors.cc
+  // The same source file is copied to both destinations since brave_origin
+  // uses the same installer behaviors as brave. We need both files because
+  // chrome/installer/setup/BUILD.gn uses ${branding_path_product}_behaviors.cc.
   fileMap.add([
     path.join(
       config.braveCoreDir,
@@ -239,6 +299,23 @@ exports.update = () => {
       'installer',
       'setup',
       'brave_behaviors.cc',
+    ),
+  ])
+  fileMap.add([
+    path.join(
+      config.braveCoreDir,
+      'chromium_src',
+      'chrome',
+      'installer',
+      'setup',
+      'brave_behaviors.cc',
+    ),
+    path.join(
+      config.srcDir,
+      'chrome',
+      'installer',
+      'setup',
+      'brave_origin_behaviors.cc',
     ),
   ])
   // Replace webui CSS to use our fonts.
@@ -354,6 +431,55 @@ exports.update = () => {
     )
     const brandingDest = path.join(chromeAppDir, 'theme', 'brave', 'BRANDING')
     explicitSourceFiles[brandingDest] = brandingSource
+
+    // Also handle brave_origin branding
+    const iconSourceOrigin = path.join(
+      braveAppDir,
+      'theme',
+      'brave_origin',
+      'mac',
+      config.channel,
+      'app.icns',
+    )
+    const iconDestOrigin = path.join(
+      chromeAppDir,
+      'theme',
+      'brave_origin',
+      'mac',
+      'app.icns',
+    )
+    explicitSourceFiles[iconDestOrigin] = iconSourceOrigin
+
+    const assetCatalogSourceOrigin = path.join(
+      braveAppDir,
+      'theme',
+      'brave_origin',
+      'mac',
+      config.channel,
+      'Assets.car',
+    )
+    const assetCatalogDestOrigin = path.join(
+      chromeAppDir,
+      'theme',
+      'brave_origin',
+      'mac',
+      'Assets.car',
+    )
+    explicitSourceFiles[assetCatalogDestOrigin] = assetCatalogSourceOrigin
+
+    const brandingSourceOrigin = path.join(
+      braveAppDir,
+      'theme',
+      'brave_origin',
+      brandingFileName,
+    )
+    const brandingDestOrigin = path.join(
+      chromeAppDir,
+      'theme',
+      'brave_origin',
+      'BRANDING',
+    )
+    explicitSourceFiles[brandingDestOrigin] = brandingSourceOrigin
   }
 
   for (const [source, output] of fileMap) {
