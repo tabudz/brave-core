@@ -29,7 +29,7 @@
 #define InfoBarContainerView BraveInfoBarContainerView
 #define BrowserViewLayout BraveBrowserViewLayout
 #define ToolbarView BraveToolbarView
-#define TabStripRegionView BraveTabStripRegionView
+#define HorizontalTabStripRegionView BraveHorizontalTabStripRegionView
 #define BookmarkBarView BraveBookmarkBarView
 #define MultiContentsView BraveMultiContentsView
 

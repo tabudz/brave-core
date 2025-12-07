@@ -54,7 +54,7 @@ class BraveVerticalTabStripRegionView : public views::View,
   };
 
   BraveVerticalTabStripRegionView(BrowserView* browser_view,
-                                  TabStripRegionView* region_view);
+                                  HorizontalTabStripRegionView* region_view);
   ~BraveVerticalTabStripRegionView() override;
 
   State state() const { return state_; }
@@ -187,7 +187,7 @@ class BraveVerticalTabStripRegionView : public views::View,
 
   raw_ptr<views::View> original_parent_of_region_view_ = nullptr;
   std::optional<size_t> tab_strip_region_view_original_index_;
-  raw_ptr<TabStripRegionView> original_region_view_ = nullptr;
+  raw_ptr<HorizontalTabStripRegionView> original_region_view_ = nullptr;
 
   raw_ptr<HeaderView> header_view_ = nullptr;
   raw_ptr<views::View> contents_view_ = nullptr;
