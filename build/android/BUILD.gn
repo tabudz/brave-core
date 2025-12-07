@@ -85,7 +85,9 @@ action("sign_app") {
 
 # Some configurations need mapping file name adjustment to match
 # previous filename on CI.
-if (target_android_output_format == "aab") {
+needs_mapping_rename = target_android_output_format == "aab" ||
+                       target_cpu == "arm" || target_cpu == "x86"
+if (needs_mapping_rename) {
   copy("brave_mappings") {
     visibility = [ "*" ]
     deps = []
@@ -100,6 +102,12 @@ if (target_android_output_format == "aab") {
       } else {
         sources += [ "$root_out_dir/apks/ChromePublic.aab.mapping" ]
         outputs += [ "$root_out_dir/apks/MonochromePublic.aab.mapping" ]
+      }
+    } else {
+      deps += [ "//chrome/android:chrome_public_apk__final_dex__r8" ]
+      if (target_cpu == "arm" || target_cpu == "x86") {
+        sources += [ "$root_out_dir/apks/ChromePublic.apk.mapping" ]
+        outputs += [ "$root_out_dir/apks/MonochromePublic.apk.mapping" ]
       }
     }
   }
@@ -121,7 +129,10 @@ copy("brave") {
       deps += [ "//chrome/android:monochrome_64_public_apk" ]
       sources += [ "$root_out_dir/apks/MonochromePublic64.apk" ]
     } else {
-      deps += [ "//chrome/android:chrome_public_apk" ]
+      deps += [
+        ":brave_mappings",
+        "//chrome/android:chrome_public_apk",
+      ]
       sources += [ "$root_out_dir/apks/ChromePublic.apk" ]
     }
   }
