@@ -116,5 +116,9 @@ export function createTopSitesHandler(
         return { topSites: [...topSites] }
       })
     },
+
+    notifyTopSiteClicked(topSite) {
+      handler.notifyTopSiteClicked(topSite)
+    },
   }
 }

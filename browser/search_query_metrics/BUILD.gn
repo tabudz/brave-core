@@ -1,0 +1,61 @@
+# Copyright (c) 2019 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+source_set("search_query_metrics") {
+  sources = [
+    "search_query_metrics_service_delegate_impl.cc",
+    "search_query_metrics_service_delegate_impl.h",
+    "search_query_metrics_service_factory.cc",
+    "search_query_metrics_service_factory.h",
+    "search_query_metrics_tab_helper.cc",
+    "search_query_metrics_tab_helper.h",
+  ]
+
+  deps = [
+    "//base",
+    "//brave/components/search_query_metrics",
+    "//chrome/browser:browser_process",
+    "//chrome/browser:shell_integration",
+    "//chrome/browser/profiles:profile",
+    "//chrome/browser/search_engines",
+    "//components/keyed_service/content",
+    "//components/prefs",
+    "//components/search_engines",
+    "//components/sessions",
+    "//components/variations",
+    "//content/public/browser",
+    "//net",
+    "//services/network/public/mojom",
+    "//ui/base",
+    "//url",
+  ]
+}
+
+source_set("unit_tests") {
+  testonly = true
+
+  sources = [ "search_query_metrics_service_factory_unittest.cc" ]
+
+  deps = [
+    ":search_query_metrics",
+    "//base/test:test_support",
+    "//testing/gtest",
+  ]
+}
+
+source_set("browser_tests") {
+  testonly = true
+
+  sources = [ "search_query_metrics_tab_helper_browsertest.cc" ]
+
+  deps = [
+    ":search_query_metrics",
+    "//brave/components/search_query_metrics:test_support",
+    "//chrome/test:test_support",
+    "//testing/gtest",
+  ]
+
+  defines = [ "HAS_OUT_OF_PROC_TEST_RUNNER" ]
+}
