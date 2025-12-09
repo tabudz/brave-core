@@ -1,12 +1,12 @@
 diff --git a/chrome/browser/updater/BUILD.gn b/chrome/browser/updater/BUILD.gn
-index 8e95c0a6257c9d63e4f439b96e951b8513bb65d4..4fda0a49110f2bffad8126983441c3d821786cb8 100644
+index 8e95c0a6257c9d63e4f439b96e951b8513bb65d4..c2a1d507805566265e148b90e8b7cc7cddd764b4 100644
 --- a/chrome/browser/updater/BUILD.gn
 +++ b/chrome/browser/updater/BUILD.gn
-@@ -81,6 +81,7 @@ source_set("scheduler") {
-   ]
+@@ -31,6 +31,7 @@ if (is_win || is_mac) {
+       "//components/version_info",
+     ]
  
-   deps = [ "//base" ]
-+  import("//brave/browser/updater/sources.gni") deps += brave_chrome_updater_scheduler_deps
++    import("//brave/browser/updater/sources.gni") deps += brave_chrome_updater_scheduler_deps
+     if (is_win) {
+       sources += [ "browser_updater_client_win.cc" ]
  
-   if (enable_updater) {
-     if (is_mac) {
