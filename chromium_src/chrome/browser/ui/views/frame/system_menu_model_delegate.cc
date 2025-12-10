@@ -9,7 +9,6 @@
 
 #include "brave/app/brave_command_ids.h"
 #include "brave/browser/ui/views/tabs/vertical_tab_utils.h"
-#include "chrome/browser/ui/browser_window/public/browser_window_features.h"
 
 #define IsCommandIdChecked IsCommandIdChecked_ChromiumImpl
 #define GetLabelForCommandId GetLabelForCommandId_ChromiumImpl
@@ -33,8 +32,7 @@ std::u16string SystemMenuModelDelegate::GetLabelForCommandId(
     // time of writing, our vertical tab strip feature isn't using the
     // browser_window_feature(), so this can be null. In this case, use
     // our utility function to determine whether vertical tab strip is shown.
-    if (!browser_->browser_window_features()
-             ->vertical_tab_strip_state_controller()) {
+    if (!tabs::VerticalTabStripStateController::From(browser_)) {
       return l10n_util::GetStringUTF16(IDS_TAB_CXMENU_SHOW_VERTICAL_TABS);
     }
   }
