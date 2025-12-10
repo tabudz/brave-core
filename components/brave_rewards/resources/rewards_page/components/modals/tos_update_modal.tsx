@@ -44,7 +44,6 @@ export function TosUpdateModal(props: Props) {
             text: getString('tosUpdateAcceptButtonLabel'),
             onClick: props.onAccept,
             isPrimary: true,
-            autoFocus: true,
           },
         ]}
       />
