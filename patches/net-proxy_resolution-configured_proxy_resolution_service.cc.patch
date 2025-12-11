@@ -1,8 +1,8 @@
 diff --git a/net/proxy_resolution/configured_proxy_resolution_service.cc b/net/proxy_resolution/configured_proxy_resolution_service.cc
-index 8c0fedf81ae74458b41a64653288508e340a6266..75b43d575dbbf889ea9a2002e791e04ad038e9ec 100644
+index d3df2a885a5ed42245a4c9ad35af0a0fcd777aab..d17fff8241405494ec2a0204ee1b0a35178143f6 100644
 --- a/net/proxy_resolution/configured_proxy_resolution_service.cc
 +++ b/net/proxy_resolution/configured_proxy_resolution_service.cc
-@@ -998,6 +998,7 @@ int ConfiguredProxyResolutionService::ResolveProxy(
+@@ -1005,6 +1005,7 @@ int ConfiguredProxyResolutionService::ResolveProxy(
    // using a direct connection for example).
    int rv = TryToCompleteSynchronously(url, /*bypass_override_rules=*/false,
                                        net_log, result);

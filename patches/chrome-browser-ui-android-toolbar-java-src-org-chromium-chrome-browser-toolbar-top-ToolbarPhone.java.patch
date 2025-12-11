@@ -1,8 +1,8 @@
 diff --git a/chrome/browser/ui/android/toolbar/java/src/org/chromium/chrome/browser/toolbar/top/ToolbarPhone.java b/chrome/browser/ui/android/toolbar/java/src/org/chromium/chrome/browser/toolbar/top/ToolbarPhone.java
-index 80c6d9cee0d0e00232b8d6626370e53f5196cfe2..d1174ec58c3fadcbd6106c4141e0e2d00db681f3 100644
+index 575e7c8f6ab4d482ae0e18f655da7ef8742b3f2f..cd8581fc5d9b33219206a1628f378df51a5e86cc 100644
 --- a/chrome/browser/ui/android/toolbar/java/src/org/chromium/chrome/browser/toolbar/top/ToolbarPhone.java
 +++ b/chrome/browser/ui/android/toolbar/java/src/org/chromium/chrome/browser/toolbar/top/ToolbarPhone.java
-@@ -563,6 +563,7 @@ public class ToolbarPhone extends ToolbarLayout
+@@ -555,6 +555,7 @@ public class ToolbarPhone extends ToolbarLayout
          if (mOptionalButtonCoordinator != null) {
              mOptionalButtonCoordinator.setBackgroundColorFilter(color);
          }
@@ -10,7 +10,7 @@ index 80c6d9cee0d0e00232b8d6626370e53f5196cfe2..d1174ec58c3fadcbd6106c4141e0e2d0
      }
  
      private void updateModernLocationBarCorners() {
-@@ -1200,6 +1201,7 @@ public class ToolbarPhone extends ToolbarLayout
+@@ -1197,6 +1198,7 @@ public class ToolbarPhone extends ToolbarLayout
       * Tab Page.
       */
      private void updateLocationBarLayoutForExpansionAnimation() {
@@ -26,7 +26,7 @@ index 80c6d9cee0d0e00232b8d6626370e53f5196cfe2..d1174ec58c3fadcbd6106c4141e0e2d0
          // Draw the tab stack button and associated text if necessary.
          if (getTabSwitcherButtonCoordinator() != null && mUrlExpansionFraction != 1f) {
              // Draw the tab stack button image.
-@@ -1936,6 +1939,7 @@ public class ToolbarPhone extends ToolbarLayout
+@@ -1937,6 +1940,7 @@ public class ToolbarPhone extends ToolbarLayout
      @Override
      public void onHomeButtonIsEnabledUpdate(boolean homeButtonEnabled) {
          mIsHomeButtonEnabled = homeButtonEnabled;
@@ -34,7 +34,7 @@ index 80c6d9cee0d0e00232b8d6626370e53f5196cfe2..d1174ec58c3fadcbd6106c4141e0e2d0
          updateButtonVisibility();
      }
  
-@@ -2335,6 +2339,7 @@ public class ToolbarPhone extends ToolbarLayout
+@@ -2328,6 +2332,7 @@ public class ToolbarPhone extends ToolbarLayout
          } else {
              populateUrlClearExpansionAnimatorSet(animators);
          }

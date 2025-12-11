@@ -1,8 +1,8 @@
 diff --git a/base/threading/thread_restrictions.h b/base/threading/thread_restrictions.h
-index 089384b9f83b648792aaa49e0c19bfe2e84f5817..35db3ea1d4d1aae9c1654f7f4d2ac7306b6badd3 100644
+index bac4f91c67608480e9756ce8c453bd7622ca3f79..58e03b87919149809b19b384436bf38c7a53af6a 100644
 --- a/base/threading/thread_restrictions.h
 +++ b/base/threading/thread_restrictions.h
-@@ -728,6 +728,7 @@ class BASE_EXPORT ScopedAllowBaseSyncPrimitives {
+@@ -734,6 +734,7 @@ class BASE_EXPORT ScopedAllowBaseSyncPrimitives {
    ScopedAllowBaseSyncPrimitives& operator=(
        const ScopedAllowBaseSyncPrimitives&) = delete;
  

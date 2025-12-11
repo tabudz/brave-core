@@ -1,8 +1,8 @@
 diff --git a/chrome/browser/about_flags.cc b/chrome/browser/about_flags.cc
-index 43c602c25388035e8c9fdf4bdff1f3b77e365294..fedada5a36c3c58bcf9d308ff23aab8dfd070efb 100644
+index 9a7c301b20f19c7d20182636236998f9e965ba91..0d2167fbe58ce56e9a588ad2cbab63c4ef0149b0 100644
 --- a/chrome/browser/about_flags.cc
 +++ b/chrome/browser/about_flags.cc
-@@ -5190,6 +5190,7 @@ const FeatureEntry::FeatureVariation
+@@ -5249,6 +5249,7 @@ const FeatureEntry::FeatureVariation
  //
  // When adding a new choice, add it to the end of the list.
  const FeatureEntry kFeatureEntries[] = {

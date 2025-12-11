@@ -1,5 +1,5 @@
 diff --git a/components/permissions/permission_request_manager.cc b/components/permissions/permission_request_manager.cc
-index 2bab870e2e2c4c74466965f0093b4aa378f195b6..76ba57eab3fbdec3ba30ace57c3a5412f8adc295 100644
+index da289f0f7122a2eaa03d9418a73628244ece4191..f8b2ea8a2d0318ada5c16c0b23fbc1ccb3458f9c 100644
 --- a/components/permissions/permission_request_manager.cc
 +++ b/components/permissions/permission_request_manager.cc
 @@ -573,6 +573,7 @@ void PermissionRequestManager::OnVisibilityChanged(

@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/resources/history/synced_device_manager.html.ts b/chrome/browser/resources/history/synced_device_manager.html.ts
-index e2676d4c40cb24854939d8d96f2296f14467aa7b..f072f0894fd9612fc1b3463c2e26bb5cd672838e 100644
+index 64c6c2f52dc7c7cfd73967e9d2d78962d331fc8e..d0369cfea5a509019bf29e4a5b0d217ca4293c16 100644
 --- a/chrome/browser/resources/history/synced_device_manager.html.ts
 +++ b/chrome/browser/resources/history/synced_device_manager.html.ts
 @@ -31,18 +31,6 @@ export function getHtml(this: HistorySyncedDeviceManagerElement) {

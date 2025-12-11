@@ -1,5 +1,5 @@
 diff --git a/third_party/blink/renderer/core/execution_context/execution_context.cc b/third_party/blink/renderer/core/execution_context/execution_context.cc
-index 631d98670fe77939874f3c6f2d37886389ebd8ed..a0edd31c6e3a3ff918cef294235019e741ce8cfa 100644
+index 10527e085bdb2f67fc24aed2b81334edd8a22a29..3f46c3e1c857591fcaf4954b28e2d3d9817df348 100644
 --- a/third_party/blink/renderer/core/execution_context/execution_context.cc
 +++ b/third_party/blink/renderer/core/execution_context/execution_context.cc
 @@ -585,6 +585,7 @@ void ExecutionContext::Trace(Visitor* visitor) const {

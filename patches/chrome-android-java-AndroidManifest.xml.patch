@@ -1,5 +1,5 @@
 diff --git a/chrome/android/java/AndroidManifest.xml b/chrome/android/java/AndroidManifest.xml
-index bd02a9b4d224efd3aef9bfe4e76896465e3ebb44..cae4917a646dc69227f12d2ed1cc9a8e1587b894 100644
+index ba663e07e91c4a9d4fb28ce7e14a614eefb30de5..52a4b099c1dc1838658e0736c76193bb9c88ac6a 100644
 --- a/chrome/android/java/AndroidManifest.xml
 +++ b/chrome/android/java/AndroidManifest.xml
 @@ -38,6 +38,7 @@ by a child template that "extends" this file.
@@ -80,7 +80,7 @@ index bd02a9b4d224efd3aef9bfe4e76896465e3ebb44..cae4917a646dc69227f12d2ed1cc9a8e
  
      {% block extra_uses_permissions %}
      {% endblock %}
-@@ -377,6 +392,7 @@ by a child template that "extends" this file.
+@@ -380,6 +395,7 @@ by a child template that "extends" this file.
              <intent-filter>
                  <action android:name="com.sec.android.airview.HOVER" />
              </intent-filter>
@@ -88,7 +88,7 @@ index bd02a9b4d224efd3aef9bfe4e76896465e3ebb44..cae4917a646dc69227f12d2ed1cc9a8e
              <meta-data android:name="android.app.searchable"
                  android:resource="@xml/searchable" />
          </activity-alias>
-@@ -916,6 +932,7 @@ by a child template that "extends" this file.
+@@ -919,6 +935,7 @@ by a child template that "extends" this file.
          </service>
  
          <!-- Quick Action Search widget -->
@@ -96,7 +96,7 @@ index bd02a9b4d224efd3aef9bfe4e76896465e3ebb44..cae4917a646dc69227f12d2ed1cc9a8e
          <receiver
              android:name="org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderSearch"
              android:label="@string/quick_action_search_widget_title"
-@@ -945,6 +962,7 @@ by a child template that "extends" this file.
+@@ -948,6 +965,7 @@ by a child template that "extends" this file.
                  android:name="android.appwidget.provider"
                  android:resource="@xml/quick_action_search_widget_dino_info" />
          </receiver>
@@ -104,7 +104,7 @@ index bd02a9b4d224efd3aef9bfe4e76896465e3ebb44..cae4917a646dc69227f12d2ed1cc9a8e
  
          <!-- Bookmarks widget -->
          <receiver android:name="com.google.android.apps.chrome.appwidget.bookmarks.BookmarkThumbnailWidgetProvider"
-@@ -1167,7 +1185,7 @@ by a child template that "extends" this file.
+@@ -1170,7 +1188,7 @@ by a child template that "extends" this file.
              {% elif is_desktop_android == "true" %}
              android:foregroundServiceType="camera|microphone"
              {% elif enable_screen_capture == "true" %}
@@ -113,7 +113,7 @@ index bd02a9b4d224efd3aef9bfe4e76896465e3ebb44..cae4917a646dc69227f12d2ed1cc9a8e
              {% endif %}
              android:exported="false"/>
          <service android:name="org.chromium.chrome.browser.media.ui.ChromeMediaNotificationControllerServices$PlaybackListenerService"
-@@ -1262,6 +1280,7 @@ by a child template that "extends" this file.
+@@ -1265,6 +1283,7 @@ by a child template that "extends" this file.
            </activity>
          {% endif %}
  

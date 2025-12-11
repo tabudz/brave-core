@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/views/overlay/video_overlay_window_views.cc b/chrome/browser/ui/views/overlay/video_overlay_window_views.cc
-index eb7e9f8d400b709a597e2f61a01fb88e66b0bd38..29143355c6da9db43b2a6e506cba6f9e2190c52e 100644
+index 7202d7f18e92fbc0cd759a1e4f84a26c0706dcc3..d9a67619a087d3b949ab9fdca14efe518d6cb05f 100644
 --- a/chrome/browser/ui/views/overlay/video_overlay_window_views.cc
 +++ b/chrome/browser/ui/views/overlay/video_overlay_window_views.cc
 @@ -353,7 +353,7 @@ std::unique_ptr<VideoOverlayWindowViews> VideoOverlayWindowViews::Create(

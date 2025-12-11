@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/resources/settings/site_settings/settings_category_default_radio_group.ts b/chrome/browser/resources/settings/site_settings/settings_category_default_radio_group.ts
-index 1ad00705bb9c003c7bae916ec96d622758cacd48..6dcd4972d65884362984a3fbd666821e7ce9034a 100644
+index a278b180c536e0eea854a044f1e810f4cacb7058..02563d8e1da5f3f26952721395eb3eb269fcb6cd 100644
 --- a/chrome/browser/resources/settings/site_settings/settings_category_default_radio_group.ts
 +++ b/chrome/browser/resources/settings/site_settings/settings_category_default_radio_group.ts
 @@ -175,6 +175,7 @@ export class SettingsCategoryDefaultRadioGroupElement extends

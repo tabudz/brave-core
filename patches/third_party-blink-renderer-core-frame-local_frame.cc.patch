@@ -1,5 +1,5 @@
 diff --git a/third_party/blink/renderer/core/frame/local_frame.cc b/third_party/blink/renderer/core/frame/local_frame.cc
-index 06c9674d90964e00b291f6f88210f885c28018c2..080042690b208dcc08d664a8d9fda6a3e9541a9a 100644
+index df98d5c959723a11e18292844f62dfc289dd7a68..e022a32d904fc4325553323ae0a7f2405cb941b8 100644
 --- a/third_party/blink/renderer/core/frame/local_frame.cc
 +++ b/third_party/blink/renderer/core/frame/local_frame.cc
 @@ -536,6 +536,7 @@ void LocalFrame::Trace(Visitor* visitor) const {

@@ -1,8 +1,8 @@
 diff --git a/chrome/browser/ui/browser_window/public/browser_window_features.h b/chrome/browser/ui/browser_window/public/browser_window_features.h
-index ac8612aa6535beb943183f437e5fe06ef326a5b2..d043f0ccdf7a40e0dfc08263d26646c26f8a5f5d 100644
+index 8aa108dec8893f16722e76ffb639dc8d653afcae..e31e880b0adf2a1e64ae5b35e78df9e1028a1c2e 100644
 --- a/chrome/browser/ui/browser_window/public/browser_window_features.h
 +++ b/chrome/browser/ui/browser_window/public/browser_window_features.h
-@@ -211,7 +211,7 @@ class AiModePageActionController;
+@@ -212,7 +212,7 @@ class OmniboxPopupCloser;
  class BrowserWindowFeatures {
   public:
    BrowserWindowFeatures();

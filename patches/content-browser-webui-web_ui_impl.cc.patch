@@ -1,8 +1,8 @@
 diff --git a/content/browser/webui/web_ui_impl.cc b/content/browser/webui/web_ui_impl.cc
-index 53a33688358986f26432e25a8421ec774fc367ea..00fe8f48b21423b269fd29b914262966cb284396 100644
+index efa17bd1582e00ebe7d33ee59ffa3b9f037e7cd1..41a9629cd55771ba43b9743afc94e38be7d131bd 100644
 --- a/content/browser/webui/web_ui_impl.cc
 +++ b/content/browser/webui/web_ui_impl.cc
-@@ -131,6 +131,7 @@ WebUIImpl::WebUIImpl(WebContents* web_contents)
+@@ -188,6 +188,7 @@ WebUIImpl::WebUIImpl(WebContents* web_contents)
        web_contents_observer_(
            std::make_unique<WebUIMainFrameObserver>(this, web_contents_)) {
    DCHECK(web_contents_);

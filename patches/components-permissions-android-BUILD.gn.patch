@@ -1,8 +1,8 @@
 diff --git a/components/permissions/android/BUILD.gn b/components/permissions/android/BUILD.gn
-index 3fee92f1476ed7dc82f83c36f690af7d91361556..4526306abbadfbb580cc38539a2d831f5e799499 100644
+index 534ed6f7641954b12fe7cf426d7631cbd41a470b..65115039dc7e9ae216fbd5ed922174195fa65b6c 100644
 --- a/components/permissions/android/BUILD.gn
 +++ b/components/permissions/android/BUILD.gn
-@@ -219,6 +219,7 @@ android_library("java") {
+@@ -215,6 +215,7 @@ android_library("java") {
      "//third_party/jni_zero:jni_zero_java",
      "//ui/android:ui_java",
    ]

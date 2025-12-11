@@ -1,8 +1,8 @@
 diff --git a/third_party/libaddressinput/chromium/chrome_metadata_source.cc b/third_party/libaddressinput/chromium/chrome_metadata_source.cc
-index 5054de5bd4e403fcbaa8cdd6abae42a4f0e89692..837dbf87822842c54809589c08be3b7ef5c187c3 100644
+index 908567e387729919466b99f856a4b501fd3504d1..59b79e3b54e7dc685aa5ab6f1d1efcb6c05be0c9 100644
 --- a/third_party/libaddressinput/chromium/chrome_metadata_source.cc
 +++ b/third_party/libaddressinput/chromium/chrome_metadata_source.cc
-@@ -57,7 +57,7 @@ ChromeMetadataSource::Request::Request(
+@@ -60,7 +60,7 @@ ChromeMetadataSource::Request::Request(
  void ChromeMetadataSource::Download(const std::string& key,
                                      const Callback& downloaded) {
    GURL resource(validation_data_url_ + key);

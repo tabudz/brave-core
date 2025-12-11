@@ -1,8 +1,8 @@
 diff --git a/config/gni/devtools_grd_files.gni b/config/gni/devtools_grd_files.gni
-index dab11f7d1a61b148bbc567f7695864f2b8479d66..7016119edda2b9d68e1e59474a18d1c813529e51 100644
+index 83a9f944f3f3809fb9dcd7a356b73eeb038fa7e5..b0eea69776e3c82f90beab2c0c5f8c44bb4d6f61 100644
 --- a/config/gni/devtools_grd_files.gni
 +++ b/config/gni/devtools_grd_files.gni
-@@ -2711,6 +2711,7 @@ grd_files_unbundled_sources = [
+@@ -2719,6 +2719,7 @@ grd_files_unbundled_sources = [
    "front_end/ui/visual_logging/LoggingState.js",
    "front_end/ui/visual_logging/NonDomState.js",
  ]

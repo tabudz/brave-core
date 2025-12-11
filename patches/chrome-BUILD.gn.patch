@@ -1,5 +1,5 @@
 diff --git a/chrome/BUILD.gn b/chrome/BUILD.gn
-index fa036801ce974378c5fb586bcf0609da24dd8547..facc2678ff865221a97ed5189f245fd3ca96ab41 100644
+index 62f0322b35144abaeb11130872a9d5463a540492..0dc602c781985a237142765d0cdda2d2452ac4a2 100644
 --- a/chrome/BUILD.gn
 +++ b/chrome/BUILD.gn
 @@ -195,6 +195,7 @@ if (!is_android && !is_mac) {
@@ -84,7 +84,7 @@ index fa036801ce974378c5fb586bcf0609da24dd8547..facc2678ff865221a97ed5189f245fd3
      "//build:branding_buildflags",
      "//build:chromeos_buildflags",
      "//chrome/browser",
-@@ -1448,7 +1458,7 @@ group("dependencies") {
+@@ -1449,7 +1459,7 @@ group("dependencies") {
  
  if (is_win) {
    process_version_rc_template("chrome_exe_version") {
@@ -93,7 +93,7 @@ index fa036801ce974378c5fb586bcf0609da24dd8547..facc2678ff865221a97ed5189f245fd3
      output = "$target_gen_dir/chrome_exe_version.rc"
    }
  
-@@ -1497,6 +1507,7 @@ group("resources") {
+@@ -1498,6 +1508,7 @@ group("resources") {
      "//chrome/browser:resources",
      "//chrome/common:resources",
      "//chrome/renderer:resources",
@@ -101,7 +101,7 @@ index fa036801ce974378c5fb586bcf0609da24dd8547..facc2678ff865221a97ed5189f245fd3
    ]
  }
  
-@@ -1551,6 +1562,7 @@ if (!is_android) {
+@@ -1552,6 +1563,7 @@ if (!is_android) {
      if (enable_resource_allowlist_generation) {
        repack_allowlist = _chrome_resource_allowlist
        deps = [ ":resource_allowlist" ]

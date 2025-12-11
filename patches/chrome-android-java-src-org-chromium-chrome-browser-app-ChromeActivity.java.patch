@@ -1,8 +1,8 @@
 diff --git a/chrome/android/java/src/org/chromium/chrome/browser/app/ChromeActivity.java b/chrome/android/java/src/org/chromium/chrome/browser/app/ChromeActivity.java
-index 4d9661569d41b9952ff0cdbaa549aef03f1da556..97d8545f77c0ff04d1360cc60b026f609aeaa7e7 100644
+index 854dc839a0949aab81343c536a2c022411a4bb39..a2798a33d230f59c5e32a586436191fb3ea59bc1 100644
 --- a/chrome/android/java/src/org/chromium/chrome/browser/app/ChromeActivity.java
 +++ b/chrome/android/java/src/org/chromium/chrome/browser/app/ChromeActivity.java
-@@ -650,7 +650,7 @@ public abstract class ChromeActivity extends AsyncInitializationActivity
+@@ -653,7 +653,7 @@ public abstract class ChromeActivity extends AsyncInitializationActivity
              mBottomContainer = findViewById(R.id.bottom_container);
  
              mSnackbarManager =

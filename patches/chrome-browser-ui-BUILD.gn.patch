@@ -1,8 +1,8 @@
 diff --git a/chrome/browser/ui/BUILD.gn b/chrome/browser/ui/BUILD.gn
-index 866916b4a2df3cbd501ad51075c83c25daa93b64..ac91b22252222735a3715b29f37b3b13361ec6e1 100644
+index e6596b447688c2bbbea480d0d809eecde6966249..eaded3001c14943da53b2b0c3a3ee0b3c8b9b5e9 100644
 --- a/chrome/browser/ui/BUILD.gn
 +++ b/chrome/browser/ui/BUILD.gn
-@@ -781,6 +781,7 @@ static_library("ui") {
+@@ -786,6 +786,7 @@ static_library("ui") {
      # gets componentized.
      "//chrome/browser/ui/extensions:impl",
    ]
@@ -10,7 +10,7 @@ index 866916b4a2df3cbd501ad51075c83c25daa93b64..ac91b22252222735a3715b29f37b3b13
  
    if (enable_vr && is_win) {
      deps += [ "//chrome/browser/vr:vr_base" ]
-@@ -3341,7 +3342,10 @@ static_library("ui") {
+@@ -3353,7 +3354,10 @@ static_library("ui") {
          "//chrome/updater/app/server/win:updater_legacy_idl",
        ]
      } else {
@@ -22,7 +22,7 @@ index 866916b4a2df3cbd501ad51075c83c25daa93b64..ac91b22252222735a3715b29f37b3b13
      }
    }
  
-@@ -5486,6 +5490,7 @@ static_library("ui_public_dependencies") {
+@@ -5494,6 +5498,7 @@ static_library("ui_public_dependencies") {
    if (enable_extensions_core) {
      public_deps += [ "//extensions/browser" ]
    }
@@ -30,7 +30,7 @@ index 866916b4a2df3cbd501ad51075c83c25daa93b64..ac91b22252222735a3715b29f37b3b13
    if (!is_android) {
      public_deps += [
        "//build:branding_buildflags",
-@@ -5609,6 +5614,7 @@ source_set("browser_navigator_params_headers") {
+@@ -5617,6 +5622,7 @@ source_set("browser_navigator_params_headers") {
      "//url",
    ]
    deps = []

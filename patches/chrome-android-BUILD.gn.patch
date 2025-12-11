@@ -1,5 +1,5 @@
 diff --git a/chrome/android/BUILD.gn b/chrome/android/BUILD.gn
-index 81be446f42d593e826d60592c05068cf95361b83..baf9b0eeaeb0899a9b708e55ef33a2529d0995d4 100644
+index ae0db6bc4471ca53a8d04d5fea4539848259ed21..609e2783fa0c12c206c7d9b2a009ec4d07fa859b 100644
 --- a/chrome/android/BUILD.gn
 +++ b/chrome/android/BUILD.gn
 @@ -162,6 +162,7 @@ if (_is_default_toolchain) {
@@ -18,7 +18,7 @@ index 81be446f42d593e826d60592c05068cf95361b83..baf9b0eeaeb0899a9b708e55ef33a252
    }
  
    android_resources("java_overlay_resources") {
-@@ -794,6 +796,7 @@ if (_is_default_toolchain) {
+@@ -797,6 +799,7 @@ if (_is_default_toolchain) {
      ]
  
      deps += feed_deps
@@ -26,7 +26,7 @@ index 81be446f42d593e826d60592c05068cf95361b83..baf9b0eeaeb0899a9b708e55ef33a252
  
      srcjar_deps = [
        ":chrome_android_java_enums_srcjar",
-@@ -810,6 +813,7 @@ if (_is_default_toolchain) {
+@@ -814,6 +817,7 @@ if (_is_default_toolchain) {
        "//components/supervised_user/core/browser:supervised_user_utils_enum_javagen",
        "//components/touch_to_search/core/browser:quick_action_category_enum_javagen",
      ]
@@ -34,7 +34,7 @@ index 81be446f42d593e826d60592c05068cf95361b83..baf9b0eeaeb0899a9b708e55ef33a252
  
      # From java_sources.gni.
      sources = chrome_java_sources
-@@ -947,6 +951,7 @@ if (_is_default_toolchain) {
+@@ -951,6 +955,7 @@ if (_is_default_toolchain) {
          "//chrome/browser/ui/browser_window/stub:java",
        ]
      }
@@ -42,7 +42,7 @@ index 81be446f42d593e826d60592c05068cf95361b83..baf9b0eeaeb0899a9b708e55ef33a252
    }
  
    action_with_pydeps("chrome_android_java_google_api_keys_srcjar") {
-@@ -1674,6 +1679,7 @@ if (_is_default_toolchain) {
+@@ -1677,6 +1682,7 @@ if (_is_default_toolchain) {
        "java/res_chromium_base/mipmap-xxxhdpi/layered_app_icon_background.png",
        "java/res_chromium_base/values/channel_constants.xml",
      ]
@@ -50,7 +50,7 @@ index 81be446f42d593e826d60592c05068cf95361b83..baf9b0eeaeb0899a9b708e55ef33a252
  
      # Dep needed to ensure override works properly.
      deps = [ ":chrome_base_module_resources" ]
-@@ -1892,6 +1898,7 @@ if (_is_default_toolchain) {
+@@ -1895,6 +1901,7 @@ if (_is_default_toolchain) {
          ":${_variant}_locale_pak_assets",
          ":${_variant}_paks",
        ]
@@ -58,7 +58,7 @@ index 81be446f42d593e826d60592c05068cf95361b83..baf9b0eeaeb0899a9b708e55ef33a252
        if (_is_monochrome) {
          deps += [ "//android_webview:locale_pak_assets" ]
        }
-@@ -2181,6 +2188,7 @@ if (_is_default_toolchain) {
+@@ -2184,6 +2191,7 @@ if (_is_default_toolchain) {
        "//third_party/androidx:androidx_annotation_annotation_experimental_java",
        "//third_party/androidx:androidx_browser_browser_java",
      ]
@@ -66,7 +66,7 @@ index 81be446f42d593e826d60592c05068cf95361b83..baf9b0eeaeb0899a9b708e55ef33a252
  
      # More deps for DFMs.
      if (dfmify_dev_ui) {
-@@ -3173,6 +3181,7 @@ if (_is_default_toolchain) {
+@@ -3175,6 +3183,7 @@ if (_is_default_toolchain) {
        "java/src/org/chromium/chrome/browser/webapps/WebApkUpdateManager.java",
        "java/src/org/chromium/chrome/browser/webapps/WebappRegistry.java",
      ]

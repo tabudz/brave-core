@@ -1,8 +1,8 @@
 diff --git a/chrome/browser/ui/views/tabs/tab_strip.cc b/chrome/browser/ui/views/tabs/tab_strip.cc
-index 13f33379ff72eb95eb46441fd83bfcebaa368d67..a155d6e424cc403f6f79cdbb1de5a78717161a0e 100644
+index d82e5e8ba71e4d9f2da83aa4e6022ff23b4d69ff..2e8bd6afb86df8da1ffb8e8467084cb214d47be8 100644
 --- a/chrome/browser/ui/views/tabs/tab_strip.cc
 +++ b/chrome/browser/ui/views/tabs/tab_strip.cc
-@@ -544,6 +544,7 @@ class TabStrip::TabDragContextImpl : public TabDragContext,
+@@ -547,6 +547,7 @@ class TabStrip::TabDragContextImpl : public TabDragContext,
  
    std::vector<gfx::Rect> CalculateBoundsForDraggedViews(
        const std::vector<TabSlotView*>& views) override {
@@ -10,7 +10,7 @@ index 13f33379ff72eb95eb46441fd83bfcebaa368d67..a155d6e424cc403f6f79cdbb1de5a787
      CHECK(!views.empty()) << "The views vector must not be empty.";
  
      std::vector<gfx::Rect> bounds;
-@@ -892,6 +893,7 @@ class TabStrip::TabDragContextImpl : public TabDragContext,
+@@ -891,6 +892,7 @@ class TabStrip::TabDragContextImpl : public TabDragContext,
          continue;
        }
  

@@ -1,8 +1,8 @@
 diff --git a/ios/chrome/browser/shared/model/prefs/browser_prefs.mm b/ios/chrome/browser/shared/model/prefs/browser_prefs.mm
-index 6c46d7ba7b8bf1d0faa80a6d63b8872e18574666..af0cb3c09c4415743036a1801b0fb919543d9ffe 100644
+index 536d52fa790ae61fe0f30e37ddf4c5cb0f8efecd..9665dac4124914d622a88f44d7bdb38235a0bec2 100644
 --- a/ios/chrome/browser/shared/model/prefs/browser_prefs.mm
 +++ b/ios/chrome/browser/shared/model/prefs/browser_prefs.mm
-@@ -703,6 +703,7 @@ void RegisterLocalStatePrefs(PrefRegistrySimple* registry) {
+@@ -701,6 +701,7 @@ void RegisterLocalStatePrefs(PrefRegistrySimple* registry) {
  
    // Deprecated 09/2025.
    registry->RegisterBooleanPref(prefs::kBottomOmnibox, false);
@@ -10,7 +10,7 @@ index 6c46d7ba7b8bf1d0faa80a6d63b8872e18574666..af0cb3c09c4415743036a1801b0fb919
  }
  
  void RegisterProfilePrefs(user_prefs::PrefRegistrySyncable* registry) {
-@@ -1180,6 +1181,7 @@ void RegisterProfilePrefs(user_prefs::PrefRegistrySyncable* registry) {
+@@ -1179,6 +1180,7 @@ void RegisterProfilePrefs(user_prefs::PrefRegistrySyncable* registry) {
    // Deprecated 12/2025.
    registry->RegisterStringPref(kAutofillStatesDataDir, std::string());
    registry->RegisterBooleanPref(prefs::kIosMiniMapShowNativeMap, true);

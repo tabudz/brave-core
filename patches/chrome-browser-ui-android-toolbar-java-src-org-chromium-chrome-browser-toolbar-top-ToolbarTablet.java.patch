@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/android/toolbar/java/src/org/chromium/chrome/browser/toolbar/top/ToolbarTablet.java b/chrome/browser/ui/android/toolbar/java/src/org/chromium/chrome/browser/toolbar/top/ToolbarTablet.java
-index 58b9d3d05f2bd165b90ae6038b7dc1b961438e51..8661827abcfe1dd8ac8025621a965048f600afcd 100644
+index fc3a7a76f4e667b32270d81ed2c81c7b1bec96ba..cb34bd87f09f02da7cdb099feb92324f0219b095 100644
 --- a/chrome/browser/ui/android/toolbar/java/src/org/chromium/chrome/browser/toolbar/top/ToolbarTablet.java
 +++ b/chrome/browser/ui/android/toolbar/java/src/org/chromium/chrome/browser/toolbar/top/ToolbarTablet.java
 @@ -270,6 +270,7 @@ public class ToolbarTablet extends ToolbarLayout {

@@ -1,8 +1,8 @@
 diff --git a/chrome/browser/metrics/chrome_feature_list_creator.cc b/chrome/browser/metrics/chrome_feature_list_creator.cc
-index d2fe80077721e0adc7628f235fd34b3bbf20cfb3..ff49669647ee963b34e5bd5a706fd781232669fc 100644
+index ad3a4039dbe4f166305042e070d3c83f24e1b055..782b3822d0a22c186de53da6d18314fdb4e2d8b7 100644
 --- a/chrome/browser/metrics/chrome_feature_list_creator.cc
 +++ b/chrome/browser/metrics/chrome_feature_list_creator.cc
-@@ -326,5 +326,6 @@ void ChromeFeatureListCreator::SetupInitialPrefs() {
+@@ -353,5 +353,6 @@ void ChromeFeatureListCreator::SetupInitialPrefs() {
      local_state_->SetTime(variations::prefs::kVariationsSeedDate,
                            base::Time::Now());
    }

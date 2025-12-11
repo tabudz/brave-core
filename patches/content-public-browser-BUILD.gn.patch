@@ -1,5 +1,5 @@
 diff --git a/content/public/browser/BUILD.gn b/content/public/browser/BUILD.gn
-index 2a0f8af4b708dca7f70cd808dfedbbbcc1b40faf..9057cdff52a94aaae196db8e013ed2df768230b4 100644
+index 758c73d81577f105a31cb43b4e771a56124f5658..fdcb1f30d55b66ef8a512ec9914d1104a314ca14 100644
 --- a/content/public/browser/BUILD.gn
 +++ b/content/public/browser/BUILD.gn
 @@ -748,6 +748,7 @@ source_set("browser_sources") {

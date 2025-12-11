@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/extensions/BUILD.gn b/chrome/browser/extensions/BUILD.gn
-index 1f0f86c655ec8d13fec7c85eb7295419d93c3e9a..685a977dddd9f1e3c258199d1967cf641eb16d17 100644
+index 24db3f4b59272467b27a5f9e7d0ae8de8e10947d..34b310db2a8c1a7911ba717eee7384ef9e125010 100644
 --- a/chrome/browser/extensions/BUILD.gn
 +++ b/chrome/browser/extensions/BUILD.gn
 @@ -1570,6 +1570,7 @@ source_set("extensions") {

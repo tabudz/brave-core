@@ -1,8 +1,8 @@
 diff --git a/content/renderer/render_thread_impl.cc b/content/renderer/render_thread_impl.cc
-index b76a57dbaa209d4309a505ef64fcb04774d26a0f..e0c3044a2a966df0001895ec8734ec7e6c446f2e 100644
+index 298b3da37ae8d635287967dc6f0333c9b1f53020..b6f2ec184aa33016f477932c6bf30651f762978c 100644
 --- a/content/renderer/render_thread_impl.cc
 +++ b/content/renderer/render_thread_impl.cc
-@@ -871,6 +871,7 @@ void RenderThreadImpl::InitializeRenderer(
+@@ -870,6 +870,7 @@ void RenderThreadImpl::InitializeRenderer(
  }
  
  void RenderThreadImpl::RegisterSchemes() {

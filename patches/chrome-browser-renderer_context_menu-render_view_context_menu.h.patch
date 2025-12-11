@@ -1,8 +1,8 @@
 diff --git a/chrome/browser/renderer_context_menu/render_view_context_menu.h b/chrome/browser/renderer_context_menu/render_view_context_menu.h
-index fa21659ea613bb9210154525564662d3a266c57e..b30a0074ad623b92fde56eef6f0daae4d975921c 100644
+index 9f129d3b465267a39956f51c880cdf2bc1d11863..a77b15170f1db37ca581f97e62dd149a49a12d84 100644
 --- a/chrome/browser/renderer_context_menu/render_view_context_menu.h
 +++ b/chrome/browser/renderer_context_menu/render_view_context_menu.h
-@@ -199,6 +199,7 @@ class RenderViewContextMenu
+@@ -198,6 +198,7 @@ class RenderViewContextMenu
    // Returns true if keyboard lock is active and requires the user to press and
    // hold escape to exit exclusive access mode.
    bool IsPressAndHoldEscRequiredToExitFullscreen() const;

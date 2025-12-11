@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/tabs/public/tab_features.h b/chrome/browser/ui/tabs/public/tab_features.h
-index 7af50bf02f861a5a3d113753b9b5bc14c451bdc1..5d9d2b64d569f64147f5cf76b82330806a37b864 100644
+index 82c101284b84b17b74e5f179ed27a69d64b69695..b6c89a5a654f03ad6a6a0cb434e3d2938314e2ae 100644
 --- a/chrome/browser/ui/tabs/public/tab_features.h
 +++ b/chrome/browser/ui/tabs/public/tab_features.h
 @@ -151,7 +151,7 @@ class TabCreationMetricsController;

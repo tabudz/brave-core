@@ -1,8 +1,8 @@
 diff --git a/components/safe_browsing/core/common/safe_browsing_prefs.cc b/components/safe_browsing/core/common/safe_browsing_prefs.cc
-index 252f02b2e94e049bbaf47159d55054b2cdfbc0ad..b548cbfbcb368a60c5a452453866d78a340ee623 100644
+index db6da6ee04e759dbc40fa1ec45134628e69eec41..372a7b96a3f6499f33d9f8dbf8fbf56eabef85aa 100644
 --- a/components/safe_browsing/core/common/safe_browsing_prefs.cc
 +++ b/components/safe_browsing/core/common/safe_browsing_prefs.cc
-@@ -139,6 +139,7 @@ bool IsSafeBrowsingEnabled(const PrefService& prefs) {
+@@ -163,6 +163,7 @@ bool IsSafeBrowsingEnabled(const PrefService& prefs) {
  }
  
  bool IsEnhancedProtectionEnabled(const PrefService& prefs) {

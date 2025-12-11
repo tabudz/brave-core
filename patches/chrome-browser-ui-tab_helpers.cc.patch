@@ -1,8 +1,8 @@
 diff --git a/chrome/browser/ui/tab_helpers.cc b/chrome/browser/ui/tab_helpers.cc
-index 35b539ad2021faf2038564c946d96f59deb6bc4a..2ec408cd9468b0c2032115b9e736e9ced4697bf2 100644
+index 4276100b177bb77a6e8d996f2bca04ffed83e424..828e27b75b7f0ffd13ec376198594e0d175f214c 100644
 --- a/chrome/browser/ui/tab_helpers.cc
 +++ b/chrome/browser/ui/tab_helpers.cc
-@@ -787,4 +787,5 @@ void TabHelpers::AttachTabHelpers(WebContents* web_contents) {
+@@ -776,4 +776,5 @@ void TabHelpers::AttachTabHelpers(WebContents* web_contents) {
  
    // This is common code for all of us. PLEASE DO YOUR PART to keep it tidy and
    // organized.

@@ -1,8 +1,8 @@
 diff --git a/chrome/browser/ui/browser_window/internal/BUILD.gn b/chrome/browser/ui/browser_window/internal/BUILD.gn
-index 86b6ba7b24bbe5ea1ed97b39c1069e3f3e937903..b3ea125f5c377eb2c38b7e08118e90a2c7b88ba8 100644
+index d2128d6366c2b5e61975e70acd94de8c9d6ba0a4..bac3c28c35f99f3c01a8d24a2ce9606717ecfb8a 100644
 --- a/chrome/browser/ui/browser_window/internal/BUILD.gn
 +++ b/chrome/browser/ui/browser_window/internal/BUILD.gn
-@@ -119,6 +119,7 @@ source_set("internal") {
+@@ -120,6 +120,7 @@ source_set("internal") {
        deps += [ "//chrome/browser/ui:overscroll_pref_manager" ]
      }
    }

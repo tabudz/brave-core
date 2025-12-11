@@ -1,8 +1,8 @@
 diff --git a/chrome/browser/ui/webui/settings/settings_localized_strings_provider.cc b/chrome/browser/ui/webui/settings/settings_localized_strings_provider.cc
-index 5a17450ba998408902faedab3b601b5f7db5140c..5a98da141e8f9699bb93ca47835bccc634d59377 100644
+index 3dd005c164bc216105a6ebac86dfd309c3f4d43d..4664a6337504a56efcc16721c2db4200482fead3 100644
 --- a/chrome/browser/ui/webui/settings/settings_localized_strings_provider.cc
 +++ b/chrome/browser/ui/webui/settings/settings_localized_strings_provider.cc
-@@ -4107,6 +4107,7 @@ void AddLocalizedStrings(content::WebUIDataSource* html_source,
+@@ -4129,6 +4129,7 @@ void AddLocalizedStrings(content::WebUIDataSource* html_source,
    policy_indicator::AddLocalizedStrings(html_source);
    AddSecurityKeysStrings(html_source);
  

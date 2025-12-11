@@ -1,5 +1,5 @@
 diff --git a/tools/metrics/histograms/metadata/permissions/histograms.xml b/tools/metrics/histograms/metadata/permissions/histograms.xml
-index 5bf514e5c9baddf49ca8a23dc38226b9bc28a7b0..8c1b038a59655e4f3b33e8a4ab5da97b9fa89b26 100644
+index edf3342d0b62836f5d90d0adac6cb2e5f981059a..3e14c33408617a6ea4bbc9b26cf437b58c935afe 100644
 --- a/tools/metrics/histograms/metadata/permissions/histograms.xml
 +++ b/tools/metrics/histograms/metadata/permissions/histograms.xml
 @@ -51,6 +51,7 @@ chromium-metrics-reviews@google.com.
@@ -10,7 +10,7 @@ index 5bf514e5c9baddf49ca8a23dc38226b9bc28a7b0..8c1b038a59655e4f3b33e8a4ab5da97b
    <variant name="RegisterProtocolHandler"/>
    <variant name="SecurityKeyAttestation"/>
    <variant name="StorageAccess"/>
-@@ -127,6 +128,7 @@ chromium-metrics-reviews@google.com.
+@@ -140,6 +141,7 @@ chromium-metrics-reviews@google.com.
    <variant name=".ProtectedMedia" summary="Protected media permission"/>
    <variant name=".PushMessaging" summary="Push messaging permission"/>
    <variant name=".Quota" summary="Quota permission"/>
