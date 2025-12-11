@@ -9,7 +9,6 @@
 #include <wrl/client.h>
 
 #include <optional>
-#include <string>
 
 #include "base/win/windows_types.h"
 
