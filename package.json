@@ -76,7 +76,7 @@
     "projects": {
       "chrome": {
         "dir": "src",
-        "tag": "145.0.7572.1",
+        "tag": "145.0.7574.1",
         "repository": {
           "url": "https://github.com/brave/chromium"
         }
