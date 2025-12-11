@@ -1363,9 +1363,6 @@ are declared in tools/grit/grit_args.gni.
     <if expr="is_android">
         </if>
 
-    <if expr="is_android">
-        </if>
-
     <if expr="is_chromeos">
       </if>
 
@@ -1381,6 +1378,8 @@ are declared in tools/grit/grit_args.gni.
     <if expr="not is_android">
       </if>
 
-    </messages>
+    <if expr="is_linux or is_macosx or is_win">
+      </if>
+  </messages>
 </release>
 </grit>
