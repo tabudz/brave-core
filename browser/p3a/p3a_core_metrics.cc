@@ -81,6 +81,8 @@ void BraveWindowTracker::OnBrowserAdded(Browser* browser) {
   if (browser->profile()->IsTor()) {
     local_state_->SetBoolean(kTorUsed, true);
     return;
+  } else if (browser->profile()->IsIncognitoProfile()) {
+    UMA_HISTOGRAM_BOOLEAN("Brave.Core.PrivateWindowUsed", true);
   }
   const char* pref = GetPrefNameForProfile(browser->profile());
   if (pref) {
