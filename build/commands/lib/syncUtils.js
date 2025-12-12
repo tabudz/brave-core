@@ -48,6 +48,12 @@ function buildDefaultGClientConfig(
         'checkout_clang_coverage_tools': true,
         'checkout_pgo_profiles': config.isBraveReleaseBuild(),
         'download_reclient': true,
+        ...(config.rbeService
+          ? {
+              'reapi_instance': 'default',
+              'reapi_address': config.rbeService,
+            }
+          : {}),
         ...config.gClientCustomVars,
       },
     },
